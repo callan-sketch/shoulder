@@ -17,15 +17,17 @@
 
   /* HERO */
   .hero{ background:var(--navy); color:#fff; padding:64px 0 0; }
-  .hero-top{ display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; }
+  .hero-top{ max-width:820px; padding-bottom:40px; }
   .hero h1{ color:#fff; font-size:clamp(2.2rem,5vw,3.4rem); margin-bottom:18px; }
-  .hero .lede{ color:rgba(247,245,241,.84); font-size:1.1rem; max-width:560px; }
-  .throw{ width:100%; max-width:400px; margin:0 auto; }
-  .throw text{ font-family:'Inter',sans-serif; font-size:14px; font-weight:500; fill:rgba(247,245,241,.85); }
-  .throw .accel{ font-weight:700; fill:#fff; }
+  .hero .lede{ color:rgba(247,245,241,.84); font-size:1.1rem; max-width:640px; }
+  .phases{ max-width:1500px; margin:0 auto; }
+  .phases img{ width:100%; height:auto; }
+  .phases figcaption{ position:relative; height:52px; margin-top:16px; border-top:2px solid rgba(247,245,241,.55); }
+  .phases figcaption span{ position:absolute; top:12px; transform:translateX(-50%); text-align:center; font-weight:600; font-size:1rem; line-height:1.25; white-space:nowrap; }
+  .phases figcaption span::before{ content:""; position:absolute; left:50%; top:-19px; width:2px; height:12px; background:#fff; }
 
   /* THE TWO WAYS IN: light = sport or movement, dark = injury (same as the bands below) */
-  .ways{ display:grid; grid-template-columns:1fr 1fr; margin-top:48px; border-radius:16px 16px 0 0; overflow:hidden; }
+  .ways{ display:grid; grid-template-columns:1fr 1fr; margin-top:28px; border-radius:16px 16px 0 0; overflow:hidden; }
   .way{ padding:28px 30px 30px; display:block; }
   .way strong{ display:block; font-family:'Fraunces',serif; font-weight:600; font-size:1.4rem; line-height:1.25; margin-bottom:6px; }
   .way span{ font-size:.94rem; display:block; }
@@ -89,7 +91,7 @@
 
   @media (max-width:860px){
     .hero{ padding-top:44px; }
-    .hero-top{ grid-template-columns:1fr; gap:24px; }
+    .hero-top{ max-width:820px; padding-bottom:40px; }
     .throw{ max-width:310px; }
     .cards{ grid-template-columns:1fr 1fr; }
     .card,.card:nth-child(n+4){ grid-column:auto; }
@@ -99,7 +101,9 @@
   }
   @media (max-width:600px){
     .track{ padding:56px 0 60px; }
-    .ways{ grid-template-columns:1fr; margin-top:28px; }
+    .ways{ grid-template-columns:1fr; margin-top:20px; }
+    .phases figcaption{ margin-top:12px; }
+    .phases figcaption span{ font-size:.7rem; white-space:normal; width:min-content; }
     .way{ padding:22px 24px 24px; }
     .cards{ grid-template-columns:1fr; }
     .lead{ padding:26px 22px; }
@@ -129,25 +133,13 @@
           <h1>Shoulder short courses for physiotherapists</h1>
           <p class="lede">Each course takes one shoulder problem from assessment and diagnosis through treatment and rehabilitation to return to sport. Take one course or several, in any order.</p>
         </div>
-        <svg class="throw" viewBox="0 0 440 400" fill="none" role="img" aria-label="Diagram of the path the hand takes around the shoulder during a throw, through wind-up, cocking, acceleration, deceleration and follow-through">
-          <g stroke-linecap="round" stroke-width="3" stroke="rgba(247,245,241,.6)">
-            <path d="M262 232 C258 290 226 322 186 318"/>
-            <path d="M172 314 C96 300 66 206 104 128"/>
-            <path d="M338 122 C362 160 366 200 356 236"/>
-            <path d="M350 250 C338 290 314 320 280 340"/>
-          </g>
-          <path d="M112 114 C156 46 276 34 330 108" stroke="#d9764a" stroke-width="9" stroke-linecap="round"/>
-          <path d="M210 200 L112 114" stroke="rgba(247,245,241,.35)" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
-          <circle cx="210" cy="200" r="13" fill="#fff"/>
-          <circle cx="112" cy="114" r="8" fill="#fff"/>
-          <text x="232" y="205">Shoulder</text>
-          <text x="268" y="262">Wind-up</text>
-          <text x="66" y="236" text-anchor="end">Cocking</text>
-          <text x="222" y="42" text-anchor="middle" class="accel">Acceleration</text>
-          <text x="352" y="118">Deceleration</text>
-          <text x="330" y="332">Follow-through</text>
-        </svg>
       </div>
+    </div>
+    <figure class="phases">
+      <img src="assets/images/hero-throwing-phases.jpg" width="1802" height="644" alt="A cricketer shown in five positions of an overhead throw, from wind-up to follow-through">
+      <figcaption><span style="left:9.8%">Wind-up</span><span style="left:26.1%">Early cocking</span><span style="left:46.3%">Late cocking</span><span style="left:67.4%">Acceleration</span><span style="left:87.6%">Follow-through</span></figcaption>
+    </figure>
+    <div class="wrap">
       <div class="ways">
         <a class="way sport" href="#sport"><strong>By sport or movement</strong><span>You know what the athlete does: throwing, swimming, lifting, climbing.</span><u>See sport and movement courses</u></a>
         <a class="way injury" href="#injury"><strong>By specific injury</strong><span>You know what is injured: impingement, rotator cuff, labrum.</span><u>See injury courses</u></a>

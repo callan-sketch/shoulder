@@ -27,6 +27,7 @@ Every course covers assessment, diagnosis, treatment, rehabilitation and return 
 - `index.html`: home page, built from `assets/courses.js`
 - `assets/courses.js`: single source of truth (ids, titles, descriptions, track, status)
 - `assets/site.css`: Core Learning design system, copied from `ai-ethics`
+- `assets/images/`: images (hero labels are live text in `index.html`, not part of the picture)
 
 Add a course by adding one entry to `COURSES`. Open it by deleting its `status` line;
 the button then links to `login.html`, so build that page first.
