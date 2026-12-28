@@ -82,9 +82,10 @@
   .steps strong{ display:block; color:var(--navy); }
   .steps span{ color:var(--ink-soft); font-size:.95rem; }
   .presenter{ background:#fff; border-top:1px solid var(--cream-dk); }
-  .bio{ max-width:720px; }
-  .bio .cred{ color:var(--navy); font-weight:600; margin-bottom:14px; }
-  .bio p{ color:var(--ink-soft); margin-bottom:12px; }
+  .people{ display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:20px; }
+  .people h3{ font-size:1.35rem; margin-bottom:4px; }
+  .people p{ color:var(--ink-soft); margin-bottom:12px; }
+  .people .cred{ color:var(--navy); font-weight:600; }
 
   @media (max-width:860px){
     .hero{ padding-top:44px; }
@@ -94,7 +95,7 @@
     .card,.card:nth-child(n+4){ grid-column:auto; }
     .row{ grid-template-columns:1fr; gap:10px; }
     .row .soon,.row .btn-primary{ justify-self:start; margin-top:6px; }
-    .how-grid{ grid-template-columns:1fr; gap:28px; }
+    .how-grid,.people{ grid-template-columns:1fr; gap:28px; }
   }
   @media (max-width:600px){
     .track{ padding:56px 0 60px; }
@@ -176,6 +177,7 @@
         <p>These are short courses, not modules. Each one stands alone, with its own quiz and its own certificate. Everything is online and self-paced.</p>
       </div>
       <ol class="steps">
+        <li><div><strong>Start with the primer</strong><span>Shoulder applied biomechanics: a short shared introduction that opens every course.</span></div></li>
         <li><div><strong>Read the guide</strong><span>A focused, referenced written guide built around a running case.</span></div></li>
         <li><div><strong>Work the case</strong><span>An interactive activity where you make the clinical decisions.</span></div></li>
         <li><div><strong>Pass the quiz</strong><span>80% to pass, with retries allowed. Your certificate is then emailed to you.</span></div></li>
@@ -184,12 +186,23 @@
   </section>
 
   <section class="block presenter">
-    <div class="wrap"><div class="bio">
-      <h2>Chris Allan</h2>
-      <p class="cred">Presenter and course developer, MPhil Sports Physiotherapy (UCT)</p>
-      <p>Chris is a sports physiotherapist with more than 25 years of clinical experience and an MPhil in Sports Physiotherapy from the University of Cape Town, awarded with distinction for his research. His clinical background spans sports and orthopaedic rehabilitation, biomechanics, return to sport and high-performance athletes.</p>
-      <p>He has lectured extensively to postgraduate Sports Medicine and Sports Physiotherapy students, and developed Core Learning to offer continuing education to coaches and physiotherapists.</p>
-    </div></div>
+    <div class="wrap">
+      <h2>Who wrote the courses</h2>
+      <div class="people">
+        <div>
+          <h3>Dr Megan Dutton</h3>
+          <p class="cred">First author, PhD (UCT)</p>
+          <p>Megan is a physiotherapist with a special interest in shoulder injuries and sporting biomechanics. Her 2019 PhD at the University of Cape Town examined the biomechanics of the cricketing shoulder and the risk factors for shoulder injury in elite cricketers.</p>
+          <p>She founded Optimal Physio in Cape Town, has worked with elite athletes and national squads, and lectures physiotherapy students at UCT.</p>
+        </div>
+        <div>
+          <h3>Chris Allan</h3>
+          <p class="cred">Course developer, MPhil Sports Physiotherapy (UCT)</p>
+          <p>Chris is a sports physiotherapist with more than 25 years of clinical experience, spanning sports and orthopaedic rehabilitation, biomechanics, return to sport and high-performance athletes.</p>
+          <p>He has lectured extensively to postgraduate Sports Medicine and Sports Physiotherapy students, and developed Core Learning to offer continuing education to coaches and physiotherapists.</p>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
 

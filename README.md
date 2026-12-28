@@ -15,6 +15,13 @@ The home page keeps the tracks apart by layout and by light against dark, not by
 
 Every course covers assessment, diagnosis, treatment, rehabilitation and return to sport.
 
+## Decisions
+
+- First author: Dr Megan Dutton. Course developer: Chris Allan. Megan to approve her bio before launch.
+- Every course opens with a shared primer: **Shoulder applied biomechanics**.
+- Pull-Ups and Climber's stay separate courses.
+- Address: `shoulder.corelearning.co.za`.
+
 ## Files
 
 - `index.html`: home page, built from `assets/courses.js`
@@ -27,7 +34,7 @@ the button then links to `login.html`, so build that page first.
 ## Still to do
 
 1. Confirm prices, CEUs and course order. Nothing about price or CEUs is shown yet.
-2. Build the Throwing Shoulder: course page, written guide, activity, PDF, quiz.
+2. Write the shared primer, then build the Throwing Shoulder: course page, written guide, activity, PDF, quiz.
 3. Add `login.html`, `dashboard.html`, `terms.html`, `privacy.html`.
-4. Add `CNAME` once the subdomain is chosen and its DNS record exists.
+4. Add `CNAME` (`shoulder.corelearning.co.za`) once its DNS record exists at GoDaddy.
 5. Wire up payments, signups, tracker and the hub card.
