@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shoulder Short Courses for Physiotherapists | Core Learning</title>
+<meta name="description" content="Stand-alone online short courses on the shoulder for physiotherapists. Choose by sport or movement, or by specific injury: assessment, diagnosis, treatment, rehabilitation and return to sport.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
+  .track, #how{ scroll-margin-top:76px; }
+
+  /* HERO */
+  .hero{ background:var(--navy); color:#fff; padding:64px 0 0; }
+  .hero-top{ display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; }
+  .hero h1{ color:#fff; font-size:clamp(2.2rem,5vw,3.4rem); margin-bottom:18px; }
+  .hero .lede{ color:rgba(247,245,241,.84); font-size:1.1rem; max-width:560px; }
+  .throw{ width:100%; max-width:400px; margin:0 auto; }
+  .throw text{ font-family:'Inter',sans-serif; font-size:14px; font-weight:500; fill:rgba(247,245,241,.85); }
+  .throw .accel{ font-weight:700; fill:#fff; }
+
+  /* THE TWO WAYS IN: light = sport or movement, dark = injury (same as the bands below) */
+  .ways{ display:grid; grid-template-columns:1fr 1fr; margin-top:48px; border-radius:16px 16px 0 0; overflow:hidden; }
+  .way{ padding:28px 30px 30px; display:block; }
+  .way strong{ display:block; font-family:'Fraunces',serif; font-weight:600; font-size:1.4rem; line-height:1.25; margin-bottom:6px; }
+  .way span{ font-size:.94rem; display:block; }
+  .way u{ display:inline-block; margin-top:14px; font-weight:600; font-size:.92rem; text-underline-offset:4px; }
+  .way.sport{ background:var(--cream); color:var(--ink-soft); }
+  .way.sport strong,.way.sport u{ color:var(--navy); }
+  .way.injury{ background:#101b27; color:rgba(247,245,241,.78); }
+  .way.injury strong,.way.injury u{ color:#fff; }
+  .way:hover u{ text-decoration-thickness:2px; }
+  .way:focus-visible{ outline-offset:-5px; }
+
+  /* TRACKS */
+  .track{ padding:76px 0 84px; }
+  .track-head{ max-width:680px; margin-bottom:36px; }
+  .track-head h2{ font-size:clamp(1.8rem,3.6vw,2.5rem); margin-bottom:12px; }
+  .track-head p{ color:var(--ink-soft); font-size:1.03rem; }
+  .soon{ display:inline-block; font-size:.8rem; font-weight:600; padding:5px 11px; border-radius:6px; background:var(--cream-dk); color:var(--ink); white-space:nowrap; }
+
+  /* Sport or movement: cards on cream */
+  .lead{ background:#fff; border:1px solid var(--cream-dk); border-left:6px solid var(--terracotta); border-radius:16px; padding:34px 36px; margin-bottom:18px; }
+  .lead h3{ font-size:clamp(1.5rem,3vw,2rem); margin:14px 0 10px; }
+  .lead > p{ color:var(--ink-soft); max-width:680px; }
+  .lead .soon{ background:var(--terracotta-dk); color:#fff; }
+  .stages{ list-style:none; display:grid; grid-template-columns:repeat(5,1fr); margin-top:28px; }
+  .stages li{ border-top:2px solid var(--navy); padding:12px 10px 0 0; font-weight:600; font-size:.92rem; color:var(--navy); position:relative; }
+  .stages li::before{ content:""; position:absolute; top:-7px; left:0; width:12px; height:12px; border-radius:50%; background:var(--navy); }
+  .stages li:last-child{ border-top-color:transparent; }
+  .stages li:last-child::before{ background:var(--terracotta); }
+  .cards{ display:grid; grid-template-columns:repeat(6,1fr); gap:18px; }
+  .card{ grid-column:span 2; background:#fff; border:1px solid var(--cream-dk); border-radius:12px; padding:22px 24px 24px; display:flex; flex-direction:column; align-items:flex-start; }
+  .card:nth-child(n+4){ grid-column:span 3; }
+  .card h3{ font-size:1.2rem; margin-bottom:8px; }
+  .card p{ font-size:.93rem; color:var(--ink-soft); margin-bottom:18px; }
+  .card .soon,.card .btn-primary{ margin-top:auto; }
+
+  /* Specific injury: ruled list on navy */
+  .track.injury{ background:var(--navy); color:#fff; }
+  .track.injury h2,.track.injury h3{ color:#fff; }
+  .track.injury .track-head p{ color:rgba(247,245,241,.8); }
+  .rows{ border-bottom:1px solid rgba(247,245,241,.28); }
+  .row{ display:grid; grid-template-columns:1fr 1.5fr auto; gap:32px; align-items:baseline; padding:28px 0; border-top:1px solid rgba(247,245,241,.28); }
+  .row h3{ font-size:1.4rem; }
+  .row p{ color:rgba(247,245,241,.8); font-size:.97rem; }
+  .track.injury .soon{ background:rgba(247,245,241,.14); color:#fff; }
+
+  /* HOW + PRESENTER */
+  .block{ padding:72px 0; }
+  .block h2{ font-size:clamp(1.6rem,3vw,2.1rem); margin-bottom:12px; }
+  .how-grid{ display:grid; grid-template-columns:1fr 1.3fr; gap:48px; }
+  .how-grid > div > p{ color:var(--ink-soft); }
+  .steps{ list-style:none; counter-reset:s; }
+  .steps li{ counter-increment:s; display:grid; grid-template-columns:40px 1fr; padding:0 0 22px; }
+  .steps li::before{ content:counter(s); font-family:'Fraunces',serif; font-weight:600; font-size:1.5rem; line-height:1.2; color:var(--terracotta-dk); }
+  .steps strong{ display:block; color:var(--navy); }
+  .steps span{ color:var(--ink-soft); font-size:.95rem; }
+  .presenter{ background:#fff; border-top:1px solid var(--cream-dk); }
+  .bio{ max-width:720px; }
+  .bio .cred{ color:var(--navy); font-weight:600; margin-bottom:14px; }
+  .bio p{ color:var(--ink-soft); margin-bottom:12px; }
+
+  @media (max-width:860px){
+    .hero{ padding-top:44px; }
+    .hero-top{ grid-template-columns:1fr; gap:24px; }
+    .throw{ max-width:310px; }
+    .cards{ grid-template-columns:1fr 1fr; }
+    .card,.card:nth-child(n+4){ grid-column:auto; }
+    .row{ grid-template-columns:1fr; gap:10px; }
+    .row .soon,.row .btn-primary{ justify-self:start; margin-top:6px; }
+    .how-grid{ grid-template-columns:1fr; gap:28px; }
+  }
+  @media (max-width:600px){
+    .track{ padding:56px 0 60px; }
+    .ways{ grid-template-columns:1fr; margin-top:28px; }
+    .way{ padding:22px 24px 24px; }
+    .cards{ grid-template-columns:1fr; }
+    .lead{ padding:26px 22px; }
+    .stages{ grid-template-columns:1fr; margin-top:22px; }
+    .stages li,.stages li:last-child{ border-top:0; border-left:2px solid var(--navy); padding:0 0 16px 18px; margin-left:6px; line-height:1.2; }
+    .stages li::before{ top:1px; left:-7px; }
+    .stages li:last-child{ border-left-color:transparent; padding-bottom:0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="index.html" class="logo-word"><span class="core">Core</span> <span class="learning">Learning</span></a>
+    <div class="nav-right">
+      <a href="https://hub.corelearning.co.za/" class="nav-link">All Core Learning courses</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <h1>Shoulder short courses for physiotherapists</h1>
+          <p class="lede">Each course takes one shoulder problem from assessment and diagnosis through treatment and rehabilitation to return to sport. Take one course or several, in any order.</p>
+        </div>
+        <svg class="throw" viewBox="0 0 440 400" fill="none" role="img" aria-label="Diagram of the path the hand takes around the shoulder during a throw, through wind-up, cocking, acceleration, deceleration and follow-through">
+          <g stroke-linecap="round" stroke-width="3" stroke="rgba(247,245,241,.6)">
+            <path d="M262 232 C258 290 226 322 186 318"/>
+            <path d="M172 314 C96 300 66 206 104 128"/>
+            <path d="M338 122 C362 160 366 200 356 236"/>
+            <path d="M350 250 C338 290 314 320 280 340"/>
+          </g>
+          <path d="M112 114 C156 46 276 34 330 108" stroke="#d9764a" stroke-width="9" stroke-linecap="round"/>
+          <path d="M210 200 L112 114" stroke="rgba(247,245,241,.35)" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round"/>
+          <circle cx="210" cy="200" r="13" fill="#fff"/>
+          <circle cx="112" cy="114" r="8" fill="#fff"/>
+          <text x="232" y="205">Shoulder</text>
+          <text x="268" y="262">Wind-up</text>
+          <text x="66" y="236" text-anchor="end">Cocking</text>
+          <text x="222" y="42" text-anchor="middle" class="accel">Acceleration</text>
+          <text x="352" y="118">Deceleration</text>
+          <text x="330" y="332">Follow-through</text>
+        </svg>
+      </div>
+      <div class="ways">
+        <a class="way sport" href="#sport"><strong>By sport or movement</strong><span>You know what the athlete does: throwing, swimming, lifting, climbing.</span><u>See sport and movement courses</u></a>
+        <a class="way injury" href="#injury"><strong>By specific injury</strong><span>You know what is injured: impingement, rotator cuff, labrum.</span><u>See injury courses</u></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="track sport" id="sport">
+    <div class="wrap">
+      <div class="track-head"><h2 id="sportTitle"></h2><p id="sportIntro"></p></div>
+      <div id="sportLead"></div>
+      <div class="cards" id="sportCards"></div>
+    </div>
+  </section>
+
+  <section class="track injury" id="injury">
+    <div class="wrap">
+      <div class="track-head"><h2 id="injuryTitle"></h2><p id="injuryIntro"></p></div>
+      <div class="rows" id="injuryRows"></div>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap how-grid">
+      <div>
+        <h2>How each course works</h2>
+        <p>These are short courses, not modules. Each one stands alone, with its own quiz and its own certificate. Everything is online and self-paced.</p>
+      </div>
+      <ol class="steps">
+        <li><div><strong>Read the guide</strong><span>A focused, referenced written guide built around a running case.</span></div></li>
+        <li><div><strong>Work the case</strong><span>An interactive activity where you make the clinical decisions.</span></div></li>
+        <li><div><strong>Pass the quiz</strong><span>80% to pass, with retries allowed. Your certificate is then emailed to you.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block presenter">
+    <div class="wrap"><div class="bio">
+      <h2>Chris Allan</h2>
+      <p class="cred">Presenter and course developer, MPhil Sports Physiotherapy (UCT)</p>
+      <p>Chris is a sports physiotherapist with more than 25 years of clinical experience and an MPhil in Sports Physiotherapy from the University of Cape Town, awarded with distinction for his research. His clinical background spans sports and orthopaedic rehabilitation, biomechanics, return to sport and high-performance athletes.</p>
+      <p>He has lectured extensively to postgraduate Sports Medicine and Sports Physiotherapy students, and developed Core Learning to offer continuing education to coaches and physiotherapists.</p>
+    </div></div>
+  </section>
+</main>
+
+<footer>
+  &copy; <span id="year"></span> <span class="footer-word"><span class="core">Core</span> <span class="learning">Learning</span></span> · <a href="mailto:info@corelearning.co.za">info@corelearning.co.za</a> · <a class="ig" href="https://www.instagram.com/core_learning_hub/" target="_blank" rel="noopener" aria-label="Core Learning on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i>@core_learning_hub</a>
+</footer>
+
+<script type="module">
+import { TRACKS, byTrack, isOpen } from './assets/courses.js';
+const $ = id => document.getElementById(id);
+$('year').textContent = new Date().getFullYear();
+
+for (const t of ['sport','injury']){
+  $(t + 'Title').textContent = TRACKS[t].title;
+  $(t + 'Intro').textContent = TRACKS[t].intro;
+}
+
+/* Open courses link to sign-up; the rest show a plain "Coming soon" label. */
+const action = (c, soon = 'Coming soon') => isOpen(c)
+  ? `<a class="btn-primary" href="login.html?course=${c.id}">Enrol${c.priceRands ? ` for R${c.priceRands}` : ''}</a>`
+  : `<span class="soon">${soon}</span>`;
+
+const sport = byTrack('sport');
+$('sportLead').innerHTML = sport.filter(c => c.first).map(c => `
+  <article class="lead">
+    ${action(c, 'First course, coming soon')}
+    <h3>${c.title}</h3>
+    <p>${c.desc}</p>
+    <ol class="stages"><li>Assessment</li><li>Diagnosis</li><li>Treatment</li><li>Rehabilitation</li><li>Return to sport</li></ol>
+  </article>`).join('');
+$('sportCards').innerHTML = sport.filter(c => !c.first).map(c => `
+  <article class="card"><h3>${c.title}</h3><p>${c.desc}</p>${action(c)}</article>`).join('');
+$('injuryRows').innerHTML = byTrack('injury').map(c => `
+  <article class="row"><h3>${c.title}</h3><p>${c.desc}</p>${action(c)}</article>`).join('');
+</script>
+</body>
+</html>
